@@ -1,0 +1,1 @@
+whisper audio.mp3 --model large --language Russian --device cuda
